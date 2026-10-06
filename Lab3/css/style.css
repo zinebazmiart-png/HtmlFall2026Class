@@ -1,0 +1,59 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', 'Arial', sans-serif;
+    font-size: 16px;
+    color: black;
+    background: #fff;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ul {
+    list-style: none;
+}
+header{
+  height: 56px;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+}
+header div {
+    flex-grow:1;
+    height:100%;
+    margin:0 15px;
+}
+header div a img{
+    width: auto;
+    height: 100%;
+}
+nav menu {
+    display: flex;
+    position: absolute;
+    text-align: center;
+    gap: 30px;
+    top: 0;
+    right:0;
+    width: 270px;
+    line-height: 56px;
+}
+nav a {
+    color: #ffffff;
+    font-size: 1.23rem;
+}
+    
+.hero {
+    display: flex;
+    min-height: 450px;
+    align-items: center;
+    Margin-bottom: 25px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #000000;
+}
